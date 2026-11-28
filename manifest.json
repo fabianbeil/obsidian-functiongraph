@@ -1,0 +1,9 @@
+{
+  "id": "function-graphs",
+  "name": "Function Graphs",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Plot mathematical functions with a square grid and origin-aware axes.",
+  "author": "",
+  "isDesktopOnly": false
+}
