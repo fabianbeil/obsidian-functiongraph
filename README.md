@@ -6,6 +6,7 @@ Ein Obsidian-Plugin zum Plotten von Funktionen `y = f(x)` mit quadratischem Rast
 
 - [Anforderungen](requirements.md): Umfang, Verhalten und Abnahmekriterien.
 - [Technische Analyse](technical-notes.md): Bezug zur Obsidian-API und zum Referenzplugin.
+- [Drittanbieter-Lizenzen](licenses/obsidian-functionplot-MIT.txt): MIT-Lizenz des Referenzprojekts.
 
 ## Verwendung
 
@@ -60,4 +61,4 @@ Zum lokalen Laden als Obsidian-Plugin müssen `main.js`, `manifest.json` und `st
 
 ## Ausgangslage
 
-Das Plugin stellt Funktionen `y=f(x)` dar. Als Funktionsreferenz dient [obsidian-functionplot](https://github.com/leonhma/obsidian-functionplot). Die zentralen Darstellungsanforderungen sind Pfeilspitzen an den positiven Achsenenden, ein quadratisches Raster und Achsen durch den Ursprung, sofern dieser im sichtbaren Ausschnitt liegt.
+Das Plugin stellt Funktionen `y=f(x)` dar und basiert konzeptionell auf [obsidian-functionplot](https://github.com/leonhma/obsidian-functionplot). Dessen MIT-Lizenz ist unter [`licenses/`](licenses/obsidian-functionplot-MIT.txt) abgelegt. Die zentralen Darstellungsanforderungen sind Pfeilspitzen an den positiven Achsenenden, ein quadratisches Raster und Achsen durch den Ursprung, sofern dieser im sichtbaren Ausschnitt liegt.
